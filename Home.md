@@ -6,5 +6,5 @@ Welcome to the N8NYE-4VCVRACK wiki!
 
 * 5 inputs
 * 5 outputs
-* 5 on/off toggle switches
+* 5 on/off toggle switches w/ white LED lights
 * 1 master output for all channels
